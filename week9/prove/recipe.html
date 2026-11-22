@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recipe Book</title>
     <link rel="stylesheet" href="recipe.css">
+    <script src="recipe.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -21,21 +22,11 @@
             </button>
         </form>
 
-        <article class="recipe">
-            <img class="recipe-image" src="images/apple-crisp.jpg" alt="Apple crisp topped with vanilla ice cream">
-            <div class="recipe-details">
-                <span class="recipe-category">dessert</span>
-                <h2>Apple Crisp</h2>
-                <span class="rating" role="img" aria-label="Rating: 4 out of 5 stars">
-                    <span aria-hidden="true">⭐</span>
-                    <span aria-hidden="true">⭐</span>
-                    <span aria-hidden="true">⭐</span>
-                    <span aria-hidden="true">⭐</span>
-                    <span class="empty-star" aria-hidden="true">☆</span>
-                </span>
-                <p class="recipe-description">This apple crisp recipe is a simple yet delicious fall dessert that's great served warm with vanilla ice cream.</p>
-            </div>
-        </article>
+        <div id="recipe-results" aria-live="polite">
+            <article class="recipe">
+             
+            </article>
+        </div>
     </main>
 
     <footer class="site-footer">
