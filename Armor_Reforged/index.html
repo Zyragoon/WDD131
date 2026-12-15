@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1220">
+    <title>Armor Reforged</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#top" aria-label="Armor Reforged home">
+            <span class="brand-mark" aria-hidden="true">AR</span>
+            <span>Armor Reforged</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#updates">Updates</a>
+        </nav>
+
+        <button class="theme-toggle" id="theme-toggle" type="button">
+            Use dark theme
+        </button>
+    </header>
+
+    <main id="top">
+        <section class="hero page-width" aria-labelledby="page-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> MINECRAFT MOD</p>
+                <h1 id="page-title">Armor<br><span>Reforged</span></h1>
+                <div class="hero-actions">
+                    <a class="button button-primary" id="download-release"
+                       href="#" aria-disabled="true">
+                        Download Latest Release
+                        <span aria-hidden="true">↓</span>
+                    </a>
+                    <a class="button button-secondary"
+                       href="https://github.com/Zyragoon/Armor_Reforged_26.x"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub repository
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+                <p class="download-status" id="latest-release-status" role="status" aria-live="polite">
+                    Checking for the latest release…
+                </p>
+            </div>
+
+            <div class="hero-panel" aria-hidden="true">
+                <span class="panel-line panel-line-one"></span>
+                <span class="panel-line panel-line-two"></span>
+                <span class="panel-orb"></span>
+                <span class="panel-caption">ARMOR REFORGED</span>
+            </div>
+        </section>
+
+        <div class="page-width content-sections">
+            <section class="content-section" id="about" aria-labelledby="about-title">
+                <div class="section-heading">
+                    <p class="eyebrow">01 / INTRODUCTION</p>
+                    <h2 id="about-title">About</h2>
+                </div>
+                <div class="section-body about-space">
+                    lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi.
+                </div>
+            </section>
+
+            <section class="content-section" id="features" aria-labelledby="features-title">
+                <div class="section-heading">
+                    <p class="eyebrow">02 / DETAILS</p>
+                    <h2 id="features-title">Features</h2>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card"></article>
+                    <article class="feature-card"></article>
+                    <article class="feature-card"></article>
+                </div>
+            </section>
+
+            <section class="content-section" id="gallery" aria-labelledby="gallery-title">
+                <div class="section-heading">
+                    <p class="eyebrow">03 / MEDIA</p>
+                    <h2 id="gallery-title">Gallery</h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-slot"><img src="images/jade_geode_with_nightvision.png" alt="Jade Geode with Night Vision"></div>
+                    <div class="gallery-slot"><img src="images/oceanic_armor.png" alt="Oceanic Armor"></div>
+                    <div class="gallery-slot"><img src="images/rhodonite_geode.png" alt="Rhodonite Geode"></div>
+                    
+                </div>
+            </section>
+
+            <section class="content-section" id="updates" aria-labelledby="updates-title">
+                <div class="section-heading">
+                    <p class="eyebrow">04 / RELEASE NOTES</p>
+                    <h2 id="updates-title">Updates</h2>
+                </div>
+                <div class="section-body updates-space" aria-live="polite">
+                    <p class="commit-status" id="latest-commit-status">Loading the latest commit…</p>
+                    <h3 class="commit-message" id="latest-commit-message" hidden></h3>
+                    <p class="commit-date" id="latest-commit-date" hidden></p>
+                    <a class="commit-link" id="latest-commit-link"
+                       target="_blank" rel="noopener noreferrer" hidden>
+                        View commit on GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer page-width">
+        <a class="brand footer-brand" href="#top">
+            <span class="brand-mark" aria-hidden="true">AR</span>
+            <span>Armor Reforged</span>
+        </a>
+        <a href="https://github.com/Zyragoon/Armor_Reforged_26.x"
+           target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </footer>
+</body>
+</html>
